@@ -25,7 +25,7 @@ HamburgerHelperMetadata:
 Path to your effect, starting from the root path of your mod's folder (the same folder that contains your map's `everest.yaml`, or base Maps folder)
 
 ex.
-`EffectPath: "Effects/YourMod/YourEffect"
+`EffectPath: "Effects/YourMod/YourEffect"`
 
 ## TimeMultiplier
 
@@ -67,3 +67,18 @@ ex.
 > This can also have rendering issues on specific strange monitor resolutions, although somewhat rare
 
 Whether or not the text should be drawn to a RenderTarget, used mainly for shader effects that look best spanned across multiple letters
+
+ex.
+`TextRenderToRenderTarget: false`
+
+## TextOffsetOutline
+
+> [!IMPORTANT]
+> This value is only used for specific `ChapterPanelCustomization` layers that draw shaders to text.
+> Requires EffectData to be rendered for this to have any effect
+
+When using shaders setup through the basic FrostHelper shader template (using a vertex shader and such), the rendering will be offset in a weird way
+This will correct the position of the outline by this same offset, in an attempt to realign the text and outline
+
+ex.
+`TextOffsetOutline: true`
