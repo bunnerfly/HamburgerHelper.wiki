@@ -14,8 +14,9 @@ For a blank texture in any field, you can use `hamburger/blank`
 This attribute section has various settings to make simple color changes to otherwise unmodifiable UI elements
 The attributes here have generally the same types of values, one for color (hex code) and one for alpha)
 
-The code for this section was written by aonkeeper4, and ported here with their permission.
-If you find a use in this for you map, feel free to give them a big thanks if you see them around!
+> [!NOTE]
+> The code for this section was written by aonkeeper4, and ported here with their permission.
+> If you find a use in this for you map, feel free to give them a big thanks if you see them around!
 
 ```yaml
 HamburgerHelperMetadata:
@@ -39,8 +40,9 @@ The attributes here are:
 
 Overlays are extra layers you can render around the chapter card in various places, with options to only render under specific conditions or be anchored to a specific point
 
-The code for this section was written by aonkeeper4, and ported here with their permission.
-If you find a use in this for you map, feel free to give them a big thanks if you see them around!
+> [!NOTE]
+> The code for this section was written by aonkeeper4, and ported here with their permission.
+> If you find a use in this for you map, feel free to give them a big thanks if you see them around!
 
 ```yaml
 HamburgerHelperMetadata:
