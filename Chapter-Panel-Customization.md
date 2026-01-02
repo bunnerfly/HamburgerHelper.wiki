@@ -50,11 +50,13 @@ HamburgerHelperMetadata:
         Color: "ffffff"
         Condition: Clear
         Anchor: Card
+        Offset: [X, Y]
         RenderEffect: XXXX
       - Texture: "yourmodname/pathto/texture2"
         Color: "ffffff"
         Condition: Silver
         Anchor: Card
+        Offset: [X, Y]
         RenderEffect: XXXX
 ```
 
