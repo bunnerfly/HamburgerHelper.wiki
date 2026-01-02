@@ -7,6 +7,8 @@ HamburgerHelperMetadata:
 
 All texture paths here start from the `Overworld` atlas (`Graphics/Atlases/Overworld/`)
 
+For a blank texture in any field, you can use `hamburger/blank`
+
 # Base Attributes
 
 These attributes go directly under the base OverworldCustomization customization section, and aren't under a subcategory
