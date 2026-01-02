@@ -35,11 +35,6 @@ The attributes here are:
 - `CheckpointOptionBgColor: "ffffff"`
 - `CheckpointOptionBgAlpha: 1`
 
-# Effect Data
-
-Effect data is used in both Overlays and shader chapter card element rendering.
-It is just how I choose to store all of the data such as parameters
-
 # Overlays
 
 Overlays are extra layers you can render around the chapter card in various places, with options to only render under specific conditions or be anchored to a specific point
