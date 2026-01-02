@@ -14,4 +14,6 @@ HamburgerHelperMetadata:
         Value: 23
 ```
 
-Once you have the main attribute set up, you can find more information on specific attributes in these other pages!
+Once you have the main attribute set up, you can find more information on specific attributes in these other pages:
+- [Overworld Customization](Overworld-Customization)
+- [Chapter Panel Customization](Chapter-Panel-Customization)
