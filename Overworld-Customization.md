@@ -1,11 +1,11 @@
-For all Overworld Customization, everything here should be under the HamburgerHelperMetadata OverworldCustomization attribute
+For all Overworld Customization, everything here should be under the `OverworldCustomization` attribute
 
 ```yaml
 HamburgerHelperMetadata:
   OverworldCustomization:
 ```
 
-File paths here start from the Overworld Atlas
+File paths here start from the `Overworld` Atlas
 
 ## CustomOverlayTexture
 
