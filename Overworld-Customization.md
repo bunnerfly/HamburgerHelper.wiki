@@ -9,10 +9,10 @@ File paths here start from the `Overworld` atlas
 
 ## CustomOverlayTexture
 
-The Purple Sunset texture that renders in the Overworld is actually called `overlay.png`.
-This attribute replaces that texture with another.
+The purplesunset texture that renders in the overworld is actually called `overlay.png`.
+This attribute can replace that texture with another.
 
-The transition out of the map back into the Overworld also renders this texture, so it may look off when transitioning back at times.
+The transition out of the map back into the overworld also renders this texture, so it may look off when transitioning back at times.
 Keep this in mind when choosing your texture!
 
 File path starts from `Graphics/Atlases/Overworld/`
@@ -25,8 +25,8 @@ HamburgerHelperMetadata:
 
 ## CustomVignetteTexture
 
-The Overworld renders a vignette texture below things like the Chapter Panel.
-This attribute replaces that texture with another.
+The overworld renders a faint vignette texture at all times.
+This attribute can replace that texture with another.
 
 File path starts from `Graphics/Atlases/Overworld/`
 
