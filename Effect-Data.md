@@ -83,3 +83,6 @@ This will correct the position of the outline by this same offset, in an attempt
 
 ex.
 `TextOffsetOutline: true`
+
+# Effect Parameters
+
