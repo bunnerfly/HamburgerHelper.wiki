@@ -5,7 +5,7 @@ HamburgerHelperMetadata:
   OverworldCustomization:
 ```
 
-File paths here start from the `Overworld` Atlas
+File paths here start from the `Overworld` atlas
 
 ## CustomOverlayTexture
 
