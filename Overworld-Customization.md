@@ -1,4 +1,4 @@
-For all Overworld Customization, everything here should be under the `OverworldCustomization` attribute
+For all overworld customization, everything here should be under the `OverworldCustomization` attribute
 
 ```yaml
 HamburgerHelperMetadata:
