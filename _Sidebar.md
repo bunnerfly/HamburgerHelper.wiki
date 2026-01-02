@@ -1,5 +1,5 @@
 [**Home**](Home)
 
 ## Metadata
-[**Overworld Customization**](Overworld)
-[**Chapter Panel Customization**](ChapterPanel)
+[**Overworld Customization**](Overworld)  
+[**Chapter Panel Customization**](ChapterPanel)  
