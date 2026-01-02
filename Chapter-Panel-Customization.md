@@ -21,6 +21,8 @@ If you find a use in this for you map, feel free to give them a big thanks if yo
 HamburgerHelperMetadata:
   ChapterPanelCustomization:
     CustomColors:
+      OptionLabelColor: "ffffff"
+      OptionLabelAlpha: 0.8
 ```
 
 The attributes here are:
