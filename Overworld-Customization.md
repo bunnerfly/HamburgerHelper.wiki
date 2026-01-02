@@ -3,7 +3,6 @@ For all Overworld Customization, everything here should be under the HamburgerHe
 ```yaml
 HamburgerHelperMetadata:
   OverworldCustomization:
-    ThisDataIsntReal: "Example"
 ```
 
 File paths here start from the Overworld Atlas
