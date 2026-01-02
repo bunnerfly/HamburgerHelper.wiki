@@ -7,6 +7,8 @@ HamburgerHelperMetadata:
 
 All texture paths here start from the `Overworld` atlas (`Graphics/Atlases/Overworld/`)
 
+# Base Values
+
 ## CustomOverlayTexture
 
 The purplesunset texture that renders in the overworld is actually called `overlay.png`.
