@@ -63,7 +63,7 @@ HamburgerHelperMetadata:
         RenderEffect: XXXX
 ```
 
-wip ^^ write this section later
+wip ^^
 
 # Shader Chapter Card Elements
 
