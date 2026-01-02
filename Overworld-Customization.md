@@ -7,7 +7,9 @@ HamburgerHelperMetadata:
 
 All texture paths here start from the `Overworld` atlas (`Graphics/Atlases/Overworld/`)
 
-# Base Values
+# Base Attributes
+
+These attributes go directly under the base OverworldCustomization customization section, and aren't under a subcategory
 
 ## CustomOverlayTexture
 
