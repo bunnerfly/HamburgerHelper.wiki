@@ -9,7 +9,7 @@ All texture paths here start from the `Overworld` atlas (`Graphics/Atlases/Overw
 
 # Base Values
 
-### CustomOverlayTexture
+## CustomOverlayTexture
 
 The purplesunset texture that renders in the overworld is actually called `overlay.png`.
 This attribute can replace that texture with another.
@@ -25,7 +25,7 @@ HamburgerHelperMetadata:
     CustomOverlayTexture: "yourmodname/pathto/texture"
 ```
 
-### CustomVignetteTexture
+## CustomVignetteTexture
 
 The overworld renders a faint vignette texture at all times.
 This attribute can replace that texture with another.
