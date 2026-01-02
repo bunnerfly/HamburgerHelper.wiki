@@ -37,7 +37,8 @@ The attributes here are:
 
 # Effect Data
 
-
+Effect data is used in both Overlays and shader chapter card element rendering.
+It is just how I choose to store all of the data such as parameters
 
 # Overlays
 
@@ -54,8 +55,16 @@ HamburgerHelperMetadata:
         Color: "ffffff"
         Condition: Clear
         Anchor: Card
+        RenderEffect: XXXX
       - Texture: "yourmodname/pathto/texture2"
         Color: "ffffff"
         Condition: Silver
         Anchor: Card
+        RenderEffect: XXXX
 ```
+
+wip ^^ write this section later
+
+# Shader Chapter Card Elements
+
+wip ^^
