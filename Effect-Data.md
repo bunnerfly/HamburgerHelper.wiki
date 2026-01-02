@@ -37,7 +37,7 @@ ex.
 
 ## TextRenderOutline
 
-> [!IMPORTANT]
+> [!NOTE]
 > This value is only used for specific `ChapterPanelCustomization` layers that draw shaders to text.
 > Requires EffectData to be rendered for this to have any effect
 
@@ -48,7 +48,7 @@ ex.
 
 ## TextOutlineColor 
 
-> [!IMPORTANT]
+> [!NOTE]
 > This value is only used for specific `ChapterPanelCustomization` layers that draw shaders to text.
 > Requires EffectData to be rendered for this to have any effect
 
@@ -59,7 +59,7 @@ ex.
 
 ## TextRenderToRenderTarget
 
-> [!IMPORTANT]
+> [!NOTE]
 > This value is only used for specific `ChapterPanelCustomization` layers that draw shaders to text.
 > Requires EffectData to be rendered for this to have any effect
 
@@ -74,7 +74,7 @@ ex.
 
 ## TextOffsetOutline
 
-> [!IMPORTANT]
+> [!NOTE]
 > This value is only used for specific `ChapterPanelCustomization` layers that draw shaders to text.
 > Requires EffectData to be rendered for this to have any effect
 
