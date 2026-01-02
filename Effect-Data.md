@@ -2,7 +2,7 @@ Effect data is used in both Overlays and shader chapter card element rendering.
 It is just how I load shaders that are input from yaml data, including processing shader parameters of many types
 
 > [!NOTE]
-> In other pages, when I reference Effect Data in example yaml data, values will be referenced as `<ED>` for simplicity
+> In other pages, when I reference Effect Data in example yaml data, values will be written as `<ED>` for simplicity
 
 # Basic Values
 
